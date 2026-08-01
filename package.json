@@ -1,0 +1,22 @@
+{
+  "name": "chronicles-of-nepal",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Chronicles of Nepal - Comprehensive Digital History Knowledge Graph",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter frontend dev",
+    "build": "pnpm --filter frontend build",
+    "build:all": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "start": "pnpm --filter frontend start"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
